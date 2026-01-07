@@ -1,0 +1,434 @@
+*{
+    font-family: 'Poppins', sans-serif;
+}
+.titlelogo{
+    color: rgba(255, 255, 255, 1);
+    font-size: 28px;
+    font-weight: bold;
+}
+.button{
+    color:#FFFFFF;
+    font-size: 20px;
+    border: 2px solid #FFFFFF;
+    border-radius: 40px;
+    padding: 10px 15px;    
+  }
+  .button:hover{
+      color: black;
+      background-color: #FFFFFF;
+  }
+  .background1{
+    background-color: rgba(31, 32, 39, 1);
+    padding: 6% 0px;
+ }
+ .lottie{
+    display: flex;
+    justify-content: center;
+ }
+ .section1h1{
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    font-size: 70px;
+    margin-bottom: 20px;
+ }
+ .section1p{
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+    margin-bottom: 20px;
+ }
+ .footerbutton{
+    display: flex;
+    justify-content: center;
+  }
+  .buttonfooter{
+    background-color:rgba(28, 28, 28, 1);
+    border: 1px solid white;
+    display: flex;
+    padding: 6px 15px;
+    color: rgba(255, 255, 255, 1);  
+    font-size: 17px;
+    font-weight: bold;
+  }
+  .buttonfooter:hover{
+      color: #FFFFFF;
+  }
+  .icon{
+    margin-top: 10px;
+    margin-right: 8px;
+  }
+  .footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+ }
+ .background2{
+    padding: 8% 0px;
+    background-color: #F5F5F5;
+}
+.background5{
+  padding: 8% 0px;
+  background-color: #F5F5F5;
+  position: relative;
+}
+.titleh1{
+  text-align: center;
+  font-size: 60px;
+  color: rgba(143, 144, 147, 1);
+}
+.titleh2{
+  text-align: center;
+  color: rgba(0, 0, 0, 1);
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 4%;
+}
+.card1{
+  text-align: center;
+}
+.title{
+  font-size: 24px;
+  color: rgba(0, 0, 0, 1);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.paragraph{
+  font-size: 20px;
+}
+.firsttext{
+  margin: 20% 0px 0px 10%;
+}
+.imagecenter{
+  text-align: center;
+}
+.image3{
+  z-index: 1;
+}
+.shape1{
+  width: 60%;
+  position: absolute;
+  top: -30%;
+  right: 0px;
+
+}
+.shape2{
+  position: absolute;
+  left: 0px;
+  top: -20%;
+  width: 56%;
+}
+.firsth1{
+  font-size: 56px;
+  margin-bottom: 17px;
+  font-weight: 600;
+}
+.firstp{
+  font-size: 21px;
+  margin-bottom: 17px;
+}
+.image2{
+  z-index: 1;
+}
+.secondtext{
+  margin: 30% 0px;
+}
+.background3{
+  padding: 6% 0px;
+  background-color: #F5F5F5;
+  position: relative;
+}
+.secondtext{
+  margin: 33% 0px;
+}
+.background4{
+  padding: 5% 0px;
+  background-color: #F5F5F5;
+}
+.all-back{
+  background-color: black;
+  /* height: 53vh; */
+  border-radius: 30px;
+  background-size: cover;
+}
+.footertitle{
+  color:rgba(255, 255, 255, 1);
+  font-size: 37px;
+  margin-bottom: 12px;
+}
+.footerpargraph{
+  color: rgba(143, 144, 147, 1);
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.footertext{
+  margin: 20% 0px;
+}
+.footerbutton1{
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 0, 0, 1);
+  /* margin-top: 35px; */
+  padding: 10px 40px;
+  font-weight: 600;
+}
+.footerbutton1:hover{
+  background-color: rgba(143, 144, 147, 1);
+  color:rgba(255, 255, 255, 1);
+  
+}
+.todo{
+  padding-top: 6%;
+  padding-right: 8%;
+}
+@media screen and (max-width:990px){
+  .background1 .section1h1{
+    font-size: 62px;
+    margin-bottom: 10%;
+  }
+  .background1 .section1p{
+    margin-bottom: 14%;
+    font-size: 27px;
+  }
+  .background2 .card1 {
+    margin: 20% 0px;
+  }
+  .background2 .card1 .paragraph{
+    font-size: 19px;
+  }
+  .background2  .card1 .title {
+    font-size: 35px;
+  }
+  .background2 .firsttext {
+    text-align: center;
+    margin: auto;
+    font-size: 15px;
+  }
+  .background2 {
+    padding: 10% 0px;
+  }
+  .background2 .firsttext .firstp{ 
+    font-size: 20px;
+  }
+  .background3 .imagecenter img{
+    width: 100%;
+  }
+  .background3 .secondtext .firsth1{
+    text-align: center;
+  }
+  .background3 .secondtext .firstp{
+    text-align: center;
+  }
+  .background5 .imagecenter img{
+    width: 100%;
+  }
+  .background5 .secondtext .firsth1{
+    text-align: center;
+  }
+  .background5 .secondtext .firstp{
+    text-align: center;
+  }
+  .background4 .all-back img{
+  width: 100%;
+    margin: 23% 8%;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+  }
+  .background4 .footertext .footerpargraph{
+    text-align: center;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+  }
+  .background4{
+    overflow: hidden;
+  }
+  .background4 .all-back .footer{
+    font-size: 28px;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+    background-color: rgba(143, 144, 147, 1);
+  }
+  .background4 .all-back .footer img{
+    width: 110%;
+  }
+  .background4 .all-back .footer .todo{
+    text-align: center;
+    margin-bottom: 10%;
+  }
+  .background4 .all-back .footer .todo .footertitle{
+    font-size: 34px;
+  }
+  .background4 .all-back .footer .todo .footerpargraph{
+    font-size: 20px;
+  }
+}
+@media screen and (max-width:800px){
+  .background1 .section1h1{
+    font-size: 62px;
+    margin-bottom: 10%;
+  }
+  .background1 .section1p{
+    margin-bottom: 14%;
+    font-size: 27px;
+  }
+  .background2 .card1 {
+    margin: 20% 0px;
+  }
+  .background2 .card1 .paragraph{
+    font-size: 23px;
+  }
+  .background2  .card1 .title {
+    font-size: 30px;
+  }
+  .background2 .firsttext {
+    text-align: center;
+    margin: auto;
+    font-size: 15px;
+  }
+  .background2 {
+    padding: 10% 0px;
+  }
+  .background2 .firsttext .firstp{ 
+    font-size: 20px;
+  }
+  .background3 .imagecenter img{
+    width: 100%;
+  }
+  .background3 .secondtext .firsth1{
+    text-align: center;
+  }
+  .background3 .secondtext .firstp{
+    text-align: center;
+  }
+  .background5 .imagecenter img{
+    width: 100%;
+  }
+  .background5 .secondtext .firsth1{
+    text-align: center;
+  }
+  .background5 .secondtext .firstp{
+    text-align: center;
+  }
+  .background4 .all-back img{
+  width: 100%;
+    margin: 23% 8%;
+  }
+  .background4 .footertext .footertitle{
+    text-align: center;
+  }
+  .background4 .footertext .footerpargraph{
+    text-align: center;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+  }
+  .background4{
+    overflow: hidden;
+  }
+  .background4 .all-back .footer{
+    font-size: 28px;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+    background-color: rgba(143, 144, 147, 1);
+  }
+  .background4 .all-back .footer img{
+    width: 100%;
+  }
+  .background4 .all-back .footer .todo{
+    text-align: center;
+    margin-bottom: 10%;
+  }
+  .background4 .all-back .footer .todo .footertitle{
+    font-size: 34px;
+  }
+  .background4 .all-back .footer .todo .footerpargraph{
+    font-size: 20px;
+  }
+}
+@media screen and (max-width:480px){
+  .navbar .titlelogo{
+    display: none;
+  }
+  .background1 .section1h1{
+    font-size: 44px;
+    margin-bottom: 10%;
+  }
+  .background1{
+    overflow: hidden;
+  }
+  .background1 .section1p{
+    margin-bottom: 14%;
+  }
+  .background1 .footerbutton {
+    margin-bottom: 15%;
+  }
+  .background2{
+    overflow: hidden;
+  }
+  .background2 .titleh1 {
+    font-size: 45px;
+  }
+  .background2 .titleh2 {
+    font-size: 45px;
+    margin-bottom: 20%;
+  }
+  .background2 .card1 {
+    margin: 27px 0px;
+  }
+  .background2  .card1 .title {
+    font-size: 30px;
+  }
+  .background2 .card1 .paragraph{
+    font-size: 25px
+  }
+  .background2 .firsttext .firsth1{
+    text-align: center;
+  }
+  .background2 .firsttext .firstp{
+    text-align: center;
+  }
+  .background3{
+    overflow: hidden;
+  }
+  .background3 .imagecenter img{
+    width: 100%;
+  }
+  .background3 .secondtext .firsth1{
+    text-align: center;
+    margin-top: -23%;
+  }
+  .background3 .secondtext .firstp{
+    text-align: center;
+  }
+  .background5{
+    overflow: hidden;
+  }
+  .background5 .imagecenter img{
+    width: 100%;
+  }
+  .background5 .secondtext .firsth1{
+    text-align: center;
+  }
+  .background5 .secondtext .firstp{
+    text-align: center; 
+  }
+  .background4{
+    overflow: hidden;
+  }
+  .background4 .all-back .footer{
+    display: contents;
+  }
+  .background4 .footertext .footerbutton1{
+    margin: 18px 26%;
+    background-color: rgba(143, 144, 147, 1);
+  }
+  .background4 .all-back .footer img{
+    width: 92%;
+  }
+  .background4 .all-back .footer .todo{
+    text-align: center;
+    margin-bottom: 10%;
+  }
+}
